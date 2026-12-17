@@ -1,6 +1,9 @@
 {
   "name": "mega-swarm",
   "compatibility_date": "2026-12-17",
+  "routes": [
+    { "pattern": "mega-swarm.com", "custom_domain": true }
+  ],
   "assets": {
     "directory": "./public"
   }
